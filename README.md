@@ -4,6 +4,18 @@
 
 I acknowledge that within a room with access to water via bathroom, how far can a man go - to mimic NAVY SEAL's hell week training ? but still I'd rate this as something between begineer & intermediate level attempt without any steroid or proper 3 square meal for body to recover, just to ensure situational awareness to a rapid action response team.
 
+Statutory notice -
+
+A typical special force agent besides showing physical and mental strength get to face typical adversaries, too - ones you would never imagine but what is this threat of getting people stuck by bees, who are you Dajjal or Devil anointing false prophets and christs because Moses or Moosa A.S doesn't exist after Joshua took over.
+
+Only Dajjal shall bring bees, thunder and thus will get his eye removed and an imprint marked on his head for misleading the perishing. Don't mind, As a person training very hard - I won't beat around the bush since I am awakening Archangel Michail spirit which rebuked satan countless times, including taking Moses's body.
+
+My spirit alike mirages protect Islamic and Jewish heavens. Please ask this to yourself, are you not mimicking the great rehersal when I compare Bombay and Bengaluru of India as USA, I mean they have enhanced cinema industry along with illuminati idolatry besides rehearsing for Protagonists and antagonist.
+
+I rebuke you in presence of all
+
+End of Notice -
+
 Psalm 118:14
 
 All relevant documents during intense physical and mental training over a sleep deprived session is attached in this repo.
