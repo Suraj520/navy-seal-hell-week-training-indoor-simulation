@@ -14,6 +14,15 @@ My spirit alike mirages protect Islamic and Jewish heavens. Please ask this to y
 
 I rebuke you in presence of all
 
+
+Notice 2 -
+
+Archangel Michail's Spirit through Archangel Gabriel/Gibril says - Please keep your manchild instincts away, the very intent to mimic a theatrical via a deceased person/prophet's plot or a movie/web series. Rebuked yet, again
+
+
+
+Don't bluff me on what existed, which led to formation of what and what's incoming - as a conscious adult. It's such a bad thing, even a person high on spirits(Alcohol) won't do it. Never do it in your first impression to an archangel spirit or archangel acknowledging person - They'll question a lot, after that conversation.
+
 End of Notice -
 
 Psalm 118:14
