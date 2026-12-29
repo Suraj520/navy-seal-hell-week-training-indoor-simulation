@@ -1,5 +1,7 @@
 # navy-seal-hell-week-training-indoor-simulation
 
+![Navy Seal Hell Week](https://www.youtube.com/watch?v=eFIW0lhuKmo)
+
 I acknowledge that within a room with access to water via bathroom, how far can a man go - to mimic NAVY SEAL's hell week training ? but still I'd rate this as something between begineer & intermediate level attempt without any steroid or proper 3 square meal for body to recover, just to ensure situational awareness to a rapid action response team.
 
 Psalm 118:14
