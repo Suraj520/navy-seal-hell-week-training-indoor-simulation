@@ -21,7 +21,7 @@ Archangel Michail's Spirit through Archangel Gabriel/Gibril says - Please keep y
 
 
 
-Don't bluff me on what existed, which led to formation of what and what's incoming - as a conscious adult. It's such a bad thing, even a person high on spirits(Alcohol) won't do it. Never do it in your first impression to an archangel spirit or archangel acknowledging person - They'll question a lot, after that conversation.
+Don't bluff me on what existed, which led to formation of what and what's incoming - as a conscious adult. It's such a bad thing, even a person high on  spirits(Alcohol) won't do it. Never do it in your first impression to an archangel spirit or archangel acknowledging person - They'll question a lot, after that conversation. Kindly know that it's not that I am not talented and cannot earn money like others, It's just that I am drawing this boundary of being an adult willing to acknowledge global world order around causes that matter over circles of people who use cinematographic scripts or deceased plot to justify their actions on innocents. This is the primary reason, I am skipping all those places where people related to media and entertainment industry exist. Archangels are not a concept of fiction, it's meant to protect the true heavens.
 
 End of Notice -
 
