@@ -1,7 +1,8 @@
 # navy-seal-hell-weak-training-indoor-simulation
 All relevant documents during intense physical and mental training over a sleep deprived session is attached in this repo.
 
-![Prayer to Archangel Michael/Michail]([https://example.com/image.png](https://imgs.search.brave.com/HAGv8R1SfjNNOilQHfQjp2pqZIdViXuwTOKpVNvB11A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vd3d3LmRp/b2Nlc2VvZmJyb29r/bHluLm9yZy93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNS8wOS81/Mi1QcmF5ZXJzLTgw/MC14LTYwMC1weC1X/ZWVrLTM5LVN0Li1N/aWNoYWVsLVByYXll/ci5qcGc_Zml0PTYw/MCw4MDAmc3NsPTE))
+![Archangel Michael](archangel-michael.png)
+
 
 
 Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium. ⁠ Imperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. ⁠ Amen.
