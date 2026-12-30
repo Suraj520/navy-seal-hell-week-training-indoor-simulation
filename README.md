@@ -95,9 +95,39 @@ Anki - Getting versed with it - Dual sided flash cards for being versed with top
 
 https://ankiweb.net/
 
+Run the python code by copying and pasting from pdf via 
 
 
-Hope to update my flash card deck, out here by (End of the Day)
+
+python name_of_file.py
+
+
+
+ensure that you have installed the following package
+
+
+
+pip install genanki 
+
+
+
+Works on Linux or Ubuntu Subsystem for Windows
+
+
+
+It will generate *.apkg decks file for your flash cards then you can import it in Anki using the following YT video tutorial
+
+
+
+This python code shall generate 2026 global reports for you to learn via flash cards - you can use it for other purpose, also.
+
+
+
+Just maintain the format - Question - Space - Answer
+
+
+
+https://www.youtube.com/watch?v=g046hgb05Ow
 
 
 Day 4 - In progress
