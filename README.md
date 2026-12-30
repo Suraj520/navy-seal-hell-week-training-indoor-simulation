@@ -156,7 +156,7 @@ Just maintain the format - Question - Space - Answer
 
 https://www.youtube.com/watch?v=g046hgb05Ow
 
-Conclusion of Day 3 - Physical Training skipped with Food being cooked for a camp
+##### Conclusion of Day 3's PT - Physical Training skipped with Food being cooked for a camp
 
 Ending Day 3 of Hell week training regime simulation under NAVY SEAL
 
@@ -184,7 +184,30 @@ Bismillah ir Rahman ir Rahim
 
 Jehovah Shalom - The lord provides
 
+##### DAY 3 - LAST SESSION TECH READ 
 
+
+Ending the day with a mandatory 30 minute technical article read followed by summarising it -
+
+Singularity in AI has led us to SI/AGI but do you know that we are headed to Physical Singularity ? How should you secure it, then ? Have a look at this 
+
+
+
+It fuses physical/embodied AI on real robot hardware (NVIDIA Jetson Orin, TI Sitara AM69x, AMD Zynq UltraScale+), post-quantum cryptography (ML-KEM, ML-DSA, Kyber, Dilithium), and blockchain/ledger trust — no tab-switching between sources.
+
+
+
+Hardware-validated, not just theoretical: it introduces Karana, the first fully integrated PQC-secure edge-AI threat-mitigation platform, benchmarked on real silicon (Intel i5-12450H gateway-class platform) across 12 target substrates including robotic fleets and swarms
+
+
+
+https://arxiv.org/pdf/2610.33862
+
+
+
+Do Explore !
+
+##### END OF THE DAY
 
 
 Day 4 - In progress
