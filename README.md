@@ -51,6 +51,8 @@ We have to punish whoever attempted this, launch a probe and have all the detail
 
 [YouTube Video Broadcast](https://www.youtube.com/watch?v=2sOrCZcezFY)
 
+[News of Ravi - Sun named guy killed](https://timesofindia.indiatimes.com/city/delhi/third-year-btech-student-found-murdered-inside-jnus-barak-hostel/articleshow/137164426.cms)
+
 End of Notice -
 
 Psalm 118:14
