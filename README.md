@@ -1,5 +1,7 @@
 # navy-seal-hell-week-training-indoor-simulation
 
+**FAKE IT TILL YOU MAKE IT ATTEMPT - EVEN IF YOU CONCLUDE 5 or 7 DAYS OF TRAINING SIMULATION - YOU MAY BE FUNCTIONAL AT 10% of the ORIGINAL GROUND REALITY REQUIREMENTS, ALTHOUGH FOODS AND BEVERAGES TO COMPLEMENT YOUR TRAINING MAYBE PROVIDED AS ONE PROCEEDS TO THE FINAL STAGES**
+
 [Navy Seal Hell Week - Introduction to Beginners or Aspirants - Similar to Spetsnaz from Russia, SBS/SAS from British, Kidon from Israel/Mossad, UAE-PG from UAE and 65th NOHED Brigade from Iran](https://www.youtube.com/watch?v=eFIW0lhuKmo)
 
 I acknowledge that within a room with access to water via bathroom, how far can a man go - to mimic NAVY SEAL's hell week training ? but still I'd rate this as something between begineer & intermediate level attempt without any steroid or proper 3 square meal for body to recover, just to ensure situational awareness to a rapid action response team.
