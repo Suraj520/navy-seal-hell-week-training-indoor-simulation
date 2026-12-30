@@ -53,6 +53,10 @@ We have to punish whoever attempted this, launch a probe and have all the detail
 
 [News of Ravi - Sun named guy killed](https://timesofindia.indiatimes.com/city/delhi/third-year-btech-student-found-murdered-inside-jnus-barak-hostel/articleshow/137164426.cms)
 
+Indra among Suns is complained and marked as spammer, anyways - Read more about the trait, He spams, screams whenever a non righteous thing happens just like a mad elephant who trumpets when sensing trouble. Know my background as one of Sun named guy - Electrical and Electronics native who consume Ayurveda similar to Ayahuasca drink in Peru
+
+My spam as voice or visual or text notes may disturb those who seek peace or meditate but I cannot see a sun named guy affected especially when no other sun with elephants around them on auspicious day of Gajapathi or Ganesha, wednesday aren't raising alarm to the worlds
+
 End of Notice -
 
 Psalm 118:14
@@ -67,6 +71,8 @@ Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias 
 
 [Google Drive Link
 ](https://drive.google.com/file/d/1-L2bVv-gw8DpGCNyM3t3KABPfaOz5yAI/view?pli=1)
+
+
 
 
 Day 1 - Situation report - 2026 global events year long
