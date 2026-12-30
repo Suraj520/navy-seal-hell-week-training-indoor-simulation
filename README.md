@@ -67,7 +67,40 @@ In real world training scenario, a significant proportion of Trainees quit the t
 Everything else is updated in Spreadsheet Tracker - Final week - Hell week training simulation - Suraj.ods(Spread sheet), not much organised unlike other spread sheet, yet. Plan to do it.
 
 
-Day 3 - Continued,
+Day 3 - 
+
+Day 3 - Hell Week Training Simulation - Computer assisted Task while Physical and Mental Training
+
+
+
+Started with rebuking a old friend from a demography - Rajasthan - quoted to be (In-law) place of great sage, Ravana - The biggest devotee of Shiva, in hinduism's cyclic yugas who met his fate in each cyclic yugas whenever he distrubed or crossed the line for bihar born women. They said it's their senior women request who consider themselves as the mother like figure of these young women of Bihar. Feel free to read more about the quoted concept. It's like sorry - For this women, even the power of the suns can be invoked to kill an immortal just to ensure that their lines of respect or hasidic faith and privacy is not disturbed. 
+
+
+
+The women out here is represented as Earth or soil who surrender themselves to the same, eventually so you can imagine the prophecy - They can affect the entire planet, if their lines are disturbed and not respected. You have to respect this prophecy since every being comes from earth or a female, even the immortals or the greatest sages or equivalent.
+
+
+
+Archangel Michael's rebuking has to be neutral for friends and family also, right - If they are also hinted to be around Satan.
+
+
+
+Besides that, The progress is -
+
+
+
+Anki - Getting versed with it - Dual sided flash cards for being versed with topics of interest
+
+
+
+https://ankiweb.net/
+
+
+
+Hope to update my flash card deck, out here by (End of the Day)
+
+
+Day 4 - In progress
 
 
 
