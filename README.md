@@ -32,6 +32,25 @@ Archangel Michail's Spirit through Archangel Gabriel/Gibril says - Please keep y
 
 Don't bluff me on what existed, which led to formation of what and what's incoming - as a conscious adult. It's such a bad thing, even a person high on  spirits(Alcohol) won't do it. Never do it in your first impression to an archangel spirit or archangel acknowledging person - They'll question a lot, after that conversation. Kindly know that it's not that I am not talented and cannot earn money like others, It's just that I am drawing this boundary of being an adult willing to acknowledge global world order around causes that matter over circles of people who use cinematographic scripts or deceased plot to justify their actions on innocents. This is the primary reason, I am skipping all those places where people related to media and entertainment industry exist. Archangels are not a concept of fiction, it's meant to protect the true heavens. It's like those Russian Dad spirit in Youth living on You only live once strategy fostered by USA's hard work yet entertainment and pleasure seeking or rewarding industries. It's like with this archangel spirit, we can be high in a room full of youth and still choose to be a wingman for the perishing youth or righteous spirits, around heavens. I hope you had a conversation with an adult like this, rare but it's eye opening, right ?
 
+Notice 3
+
+Hi/En - Sun named guy Ravi Teja, 3rd year student found dead in JNU - 
+
+Please grant me veto for suns - For safety of all sun named adults in all religions, nationalities or equivalent. 
+
+- Killing a sun named person even under an ape invites people to be given a threat of being killed until his father comes for mercy, this is not acceptable in Hinduism as world's oldest religion - someone threatening to kill sun named people. 
+
+- I aspire veto from special forces of all nations across islamic and judaism heavens to take down or deal with this person 
+
+
+If someone among you, share the flying heavenly elephant that can be acknowledged in all islamic and judaism heavens beyond one in india sought to be maintained under one of the sun's drinking soma drink, please raise alert or pseudo trumpet because killing a young sun named guy is not acceptable. 
+
+
+
+We have to punish whoever attempted this, launch a probe and have all the details. You have to be under the troop of Ganesha whose day is today -Wednesday and is known as Gajapathi around Shiva idolatry.
+
+[YouTube Video Broadcast](https://www.youtube.com/watch?v=2sOrCZcezFY)
+
 End of Notice -
 
 Psalm 118:14
