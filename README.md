@@ -53,6 +53,8 @@ I wanted to end the year with a hackathon after completing NASA Space Apps Chall
 
 Day 2 - Nothing much as a substantial report was fetched besides rigorous training - with or without water , solving reasoning problems while studying some concepts. Thought that by the end of the day, I'd still continue the streak of sleeping on the chair but the body pain was immense and I had to lay down straight and what happened after that, is part and parcel of the organic human build - hormones - natural or organically simulated and the tiredness that follows up, regardless - the intent to continue to Day 3, is strong. However, I may be continuing at 10% of the HELL WEEK TRAINING REGIME OF NAVY SEAL THAT EXTENDS TO 5 DAY, BUT I WILL DO IT FOR 7 DAYS.
 
+In real world training scenario, a significant proportion of Trainees quit the training by Day 2 - Fact check
+
 Everything else is updated in Spreadsheet Tracker - Final week - Hell week training simulation - Suraj.ods(Spread sheet), not much organised unlike other spread sheet, yet. Plan to do it.
 
 
