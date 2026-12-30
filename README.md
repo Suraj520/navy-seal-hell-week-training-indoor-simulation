@@ -51,7 +51,16 @@ It's inspired by Archangel Michael/Michail idolatry that says - Don't make peace
 
 I wanted to end the year with a hackathon after completing NASA Space Apps Challenge 2026 submission around Terraformers - https://lnkd.in/dDBtcxaE but then this time, I thought why not stretch a bit more to motivate people to party less and recognise the attempts of those who protect nations and their peace as special forces unit ? For them, what is christmas or what is New Year ?
 
-Day 2 - Situation report - Court martialed faithful(Islamic, christian, jew) special forces armies or ones sentenced to death or life time prison due to unreasonable usage of hypnosis technologies and interfaces. Survey report since Covid 19(2022*)
+Day 2 - Nothing much as a substantial report was fetched besides rigorous training - with or without water , solving reasoning problems while studying some concepts. Thought that by the end of the day, I'd still continue the streak of sleeping on the chair but the body pain was immense and I had to lay down straight and what happened after that, is part and parcel of the organic human build - hormones - natural or organically simulated and the tiredness that follows up, regardless - the intent to continue to Day 3, is strong. However, I may be continuing at 10% of the HELL WEEK TRAINING REGIME OF NAVY SEAL THAT EXTENDS TO 5 DAY, BUT I WILL DO IT FOR 7 DAYS.
+
+Everything else is updated in Spreadsheet Tracker - Final week - Hell week training simulation - Suraj.ods(Spread sheet), not much organised unlike other spread sheet, yet. Plan to do it.
+
+
+Day 3 - Continued,
+
+
+
+Day 2 till 7(Long term - Situation report) - Court martialed faithful(Islamic, christian, jew) special forces armies or ones sentenced to death or life time prison due to unreasonable usage of hypnosis technologies and interfaces. Survey report since Covid 19(2022*)
 
 
 #2026 #year #recap #global #events #news #navy #seal #special #forces #simulation #physical #mental #spetsnaz #sbs #sas #british #mossad #america #russia #iran #arabemirates #china #asia #korea #europe #nasa #spaceapps 
