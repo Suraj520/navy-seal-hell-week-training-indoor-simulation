@@ -156,6 +156,36 @@ Just maintain the format - Question - Space - Answer
 
 https://www.youtube.com/watch?v=g046hgb05Ow
 
+Conclusion of Day 3 - Physical Training skipped with Food being cooked for a camp
+
+Ending Day 3 of Hell week training regime simulation under NAVY SEAL
+
+
+
+Progress logged on Github - https://github.com/Suraj520/navy-seal-hell-week-training-indoor-simulation/
+
+
+
+Skipped Physical Training for the last session with Cooking food for 4 people, emphasizing that in some rescue, search missions - a person is expected to cook for his fellow team mates, too.
+
+
+
+Emphasized that since I have invoked Archangel Michail's spirit acknowledged as protector of islamic and jewish heavens, so the code of conduct is simple - any one who wish to take from the cooked or processed food, should be a man only - who acknowledges that heavens move forward acknowledging Prophet Adam A.S, Iblis or equivalent - even if they want to serve women who is not a mother figure like Mary A.S. The rules cannot be mend.
+
+A man can steal from the basket of heaven that is either being prepared by Archangels as servants of heavens or being guarded, to serve the dependents but he should be ready to serve acknowledging the curse from Yehova/Hashem/Allah on Prophet Adam/Adam A.S and thereby every other human or prophet forked after him.
+
+
+
+Let this word be truth since in the beginning was the word, the word was with god and the word was god. As we conclude to Orthodoxy christmas around N.Y.E.
+
+
+
+Bismillah ir Rahman ir Rahim
+
+Jehovah Shalom - The lord provides
+
+
+
 
 Day 4 - In progress
 
