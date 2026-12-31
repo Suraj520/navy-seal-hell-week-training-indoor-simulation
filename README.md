@@ -2,6 +2,20 @@
 
 # Quit due to unavoidable constraints - Day 4 First Half
 
+```Concluding notes from the mission - Debrief - Concluded this NAVY SEAL Drill - Hell week or so as to say, ended it after Day 4 PT1, because my body, mind and spirit cannot take it beyond the point. You know it, right ? We all have thresholds !
+
+
+
+Key takeaways upon acknowledging Archangel Michail(Bachelor)'s spirit whose idolatry is being worshipped by armies of heavens of Islamic and Judaism Heavens -
+
+
+
+Nothing, What are you expecting ? A NAVY SEAL or special force agent just concluded their mission knowing that they followed the command to take down someone that's aligned with Michail's quote - Make no peace with evil, The assigned recruit knew he will either - Rest in peace while combating the enemy or after the mission concludes, He will come home or be sent back to rest in peace with his family for few days.
+
+
+
+LinkedIn and the entire modern digital workforce have given us that fancy feeling of work when some professions are so hard to describe, most of people even never understand what these things are - in a single life time because they live in their bubble of illusion or so as to say comfortable reality. You know right, it's not lights, action, camera with props or the scenes of Special force agent shown on camera for entertainment or educational purposes, right ? It's a direct combat with satan on behalf of armies of heavens```
+
 **EVEN IF I CONCLUDE 5 or 7 DAYS OF TRAINING SIMULATION - I MAY BE FUNCTIONAL AT 10% of the ORIGINAL GROUND REALITY REQUIREMENTS, ALTHOUGH FOODS AND BEVERAGES TO COMPLEMENT THE TRAINING MAYBE PROVIDED AS ONE PROCEEDS TO THE FINAL STAGES INCLUDING GLP1 and OTHER CLASS - 1 DRUGS TO ACT AS PAIN KILLERS OR ANAESTHESIA IN CASE OF AN INJURY/INFECTION OR SUCH**
 
 ONE SHOULD EXPECT TO SHART THEIR PANTS, PEE or EVEN PUKE IF THEY MANAGE TO MOVE BEYOND DAY 3 IN A REAL WORLD GROUND TRAINING SCENARIO EVALUATING AN ENROLLED CANDIDATE'S PHYSICAL, MENTAL AS WELL AS APTITUDE, ANALYTICAL AND OTHER SKILLS.
