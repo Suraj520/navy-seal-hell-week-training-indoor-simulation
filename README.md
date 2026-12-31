@@ -232,6 +232,16 @@ Starting my 4th day with pain, willingness to push and reporting back to the bas
 Abbreviation - Blueprint - Blueprint around Digital Telepathy and Self assembling Swarm robots that can reproduce thereby reaching a hybrid Physical + Digital Singularity.
 
 
+#### REVELATION FROM AN ARCHANGEL
+
+Men acknowledging command, in faith say - So, it shall be done as per the command, no questions asked.
+
+
+
+Men also rebuke the unfaithful amongst men by saying the Lord rebuke you. Isn't it peak archangel michail/michael spirit of me ? Archangel Gabriel/Jibril as messenger should understand. They optionally say, I am not responsible if you don't understand what's being said in this short command as a messenger.
+
+![image](message.jpeg)
+
 #### END OF DAY 4
 
 
