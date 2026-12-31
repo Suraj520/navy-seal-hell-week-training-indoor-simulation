@@ -1,5 +1,7 @@
 # navy-seal-hell-week-training-indoor-simulation
 
+# Quit due to unavoidable constraints - Day 4 First Half
+
 **EVEN IF I CONCLUDE 5 or 7 DAYS OF TRAINING SIMULATION - I MAY BE FUNCTIONAL AT 10% of the ORIGINAL GROUND REALITY REQUIREMENTS, ALTHOUGH FOODS AND BEVERAGES TO COMPLEMENT THE TRAINING MAYBE PROVIDED AS ONE PROCEEDS TO THE FINAL STAGES INCLUDING GLP1 and OTHER CLASS - 1 DRUGS TO ACT AS PAIN KILLERS OR ANAESTHESIA IN CASE OF AN INJURY/INFECTION OR SUCH**
 
 
@@ -255,10 +257,13 @@ Men also rebuke the unfaithful amongst men by saying the Lord rebuke you. Isn't 
 
 ![image](message.jpeg)
 
-#### END OF DAY 4
+#### END OF 1ST attempt after Day 4, 1st PT session.
 
 
-Day 2 till 7(Long term - Situation report) - Court martialed faithful(Islamic, christian, jew) special forces armies or ones sentenced to death or life time prison due to unreasonable usage of hypnosis technologies and interfaces. Survey report since Covid 19(2022*)
+# Pending reports 
+
+1. Restructuring and Reformatting the README
+2. Day 2 till 7(Long term - Situation report) - Court martialed faithful(Islamic, christian, jew) special forces armies or ones sentenced to death or life time prison due to unreasonable usage of hypnosis technologies and interfaces. Survey report since Covid 19(2022*)
 
 
 #2026 #year #recap #global #events #news #navy #seal #special #forces #simulation #physical #mental #spetsnaz #sbs #sas #british #mossad #america #russia #iran #arabemirates #china #asia #korea #europe #nasa #spaceapps 
