@@ -210,8 +210,29 @@ Do Explore !
 ##### END OF THE DAY
 
 
-Day 4 - In progress
+## Day 4
 
+
+Told you, The intent of achieving digital singularity and build clones of human via physical singularity is to achieve peak level disguise. I only floated the mechanism  so as to say open sourced blueprint and then gave a work around, as to how you can breach it with a esp module integrated with a microphone to mimic your brain through byte or bit sized offline LLMs that think like human brain via input through the ears like microphone. 
+
+
+
+Once you all are confident that I am reading each other especially when we are converging to singularity, each person will be replaced by a claude fm alike online continuously chattering mind service to serve you the ultimate disguise and show that the people at top won't want to make any deal with their peace and privacy and if people at middle or bottom are willing to invade, they better remain stuck in their own quoted mental state which is like basing your entire existence on thoughts of other person which can be an AI programmed to criticize your very thought beyond people in our community who have been doing it via verbal or equivalent actions. Welcome to the Matrix revelations, This is Neo - Just kidding. 
+
+
+
+Preserve your peace.if you are going to affected by texts, let it be the ones of books by acknowledged authors known for changing lives through their genres of writing. That was the mission to guide people through an expert in their domain, via kitabo ka saar but in this era - it got compensated or so as to say diluted. 
+
+
+
+Starting my 4th day with pain, willingness to push and reporting back to the base in a 400 word or more debrief
+
+
+
+Abbreviation - Blueprint - Blueprint around Digital Telepathy and Self assembling Swarm robots that can reproduce thereby reaching a hybrid Physical + Digital Singularity.
+
+
+#### END OF DAY 4
 
 
 Day 2 till 7(Long term - Situation report) - Court martialed faithful(Islamic, christian, jew) special forces armies or ones sentenced to death or life time prison due to unreasonable usage of hypnosis technologies and interfaces. Survey report since Covid 19(2022*)
