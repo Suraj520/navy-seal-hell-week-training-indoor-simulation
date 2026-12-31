@@ -32,7 +32,7 @@ Archangel Michail's Spirit through Archangel Gabriel/Gibril says - Please keep y
 
 Don't bluff me on what existed, which led to formation of what and what's incoming - as a conscious adult. It's such a bad thing, even a person high on  spirits(Alcohol) won't do it. Never do it in your first impression to an archangel spirit or archangel acknowledging person - They'll question a lot, after that conversation. Kindly know that it's not that I am not talented and cannot earn money like others, It's just that I am drawing this boundary of being an adult willing to acknowledge global world order around causes that matter over circles of people who use cinematographic scripts or deceased plot to justify their actions on innocents. This is the primary reason, I am skipping all those places where people related to media and entertainment industry exist. Archangels are not a concept of fiction, it's meant to protect the true heavens. It's like those Russian Dad spirit in Youth living on You only live once strategy fostered by USA's hard work yet entertainment and pleasure seeking or rewarding industries. It's like with this archangel spirit, we can be high in a room full of youth and still choose to be a wingman for the perishing youth or righteous spirits, around heavens. I hope you had a conversation with an adult like this, rare but it's eye opening, right ?
 
-Notice 3
+######## Notice 3
 
 Hi/En - Sun named guy Ravi Teja, 3rd year student found dead in JNU - 
 
@@ -58,6 +58,19 @@ Indra among Suns is complained and marked as spammer, anyways - Read more about 
 My spam as voice or visual or text notes may disturb those who seek peace or meditate but I cannot see a sun named guy affected especially when no other sun with elephants around them on auspicious day of Gajapathi or Ganesha, wednesday aren't raising alarm to the worlds
 
 End of Notice -
+
+##### Notice 4
+
+100 delicate touches of the jeweller equals one touch of the ironsmith
+
+What does it mean ?
+
+Sometimes in our lives, we forget that even youth are misled and perishing and follow the satan who anoints false prophets and christs via fake magics and seek to falsely rebuke those who stand against him by saying - I am your lord and I command you to instantiate this magic to punish him or her.
+
+In reality, it's just hundred delicate touches of him via nanotechnology coupled with wireless network aware that when he meets the real archangel spirit, judgement happens face to face without any false magic without any DC or Marvel script where he does what dajjal does.
+
+This is the truth since in the beginning was the word, the word was with God and the word was God
+
 
 Psalm 118:14
 
