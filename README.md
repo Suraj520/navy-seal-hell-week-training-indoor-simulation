@@ -67,7 +67,7 @@ What does it mean ?
 
 Sometimes in our lives, we forget that even youth are misled and perishing and follow the satan who anoints false prophets and christs via fake magics and seek to falsely rebuke those who stand against him by saying - I am your lord and I command you to instantiate this magic to punish him or her.
 
-In reality, it's just hundred delicate touches of him via nanotechnology coupled with wireless network aware that when he meets the real archangel spirit, judgement happens face to face without any false magic without any DC or Marvel script where he does what dajjal does.
+In reality, it's just hundred delicate touches of him via nanotechnology coupled with wireless network aware that when he meets the real archangel spirit, judgement happens face to face without any false magic without any DC or Marvel script where he does what dajjal does. The islamic or judaism heavens know it since beginning.
 
 This is the truth since in the beginning was the word, the word was with God and the word was God
 
