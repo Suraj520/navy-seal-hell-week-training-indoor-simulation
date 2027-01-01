@@ -25,7 +25,7 @@ Again, I iterate - An abusive person to not tolerate a bull shit, is better than
 
 #navy #seal
 
-[![Watch the Video](https://img.shields.io/badge/Watch-Project%20Demo-red?style=for-the-badge&logo=youtube)](./TypeofGovernance.mp4)
+[![Watch the Video](https://img.shields.io/badge/Watch-experience%20Demo-blue?style=for-the-badge&logo=youtube)](./TypeofGovernance.mp4)
 
  - Download and watch this video
 
