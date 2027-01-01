@@ -2,9 +2,7 @@
 
 # Quit due to unavoidable constraints - Day 4 First Half
 
-```Concluding notes from the mission - Debrief - Concluded this NAVY SEAL Drill - Hell week or so as to say, ended it after Day 4 PT1, because my body, mind and spirit cannot take it beyond the point. You know it, right ? We all have thresholds !
-
-```
+```Concluding notes from the mission - Debrief - Concluded this NAVY SEAL Drill - Hell week or so as to say, ended it after Day 4 PT1, because my body, mind and spirit cannot take it beyond the point. You know it, right ? We all have thresholds !```
 
 
 #### How did your training go ? 
