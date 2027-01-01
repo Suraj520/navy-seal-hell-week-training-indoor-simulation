@@ -119,6 +119,15 @@ In reality, it's just hundred delicate touches of him via nanotechnology coupled
 This is the truth since in the beginning was the word, the word was with God and the word was God.
 
 
+#### NOTICE TO EMPHASIZE THE SERIOUSNESS OF BEING REBUKED IN PRESENCE OF ISLAMIC AND JUDAISM HEAVENS
+
+It's like someone's around the righteous plot with righteous spirit is requesting to not cross the line but you still insist, even if the requests have come to the archangels - so why should the ultimate archangel michael, make peace with you ? It's not in the trait.
+
+If archangels give satan few more month, he will create more chaos via nanotechnology that's reaching singularity. Let this be noted to archangel Gabriel as the messenger. Rebuking usually, is a serious notice - that I don't like your actions and you should not interfere in the righteous concern
+
+![rebuke](rebuke.png)
+
+
 Psalm 118:14
 
 All relevant documents during intense physical and mental training over a sleep deprived session is attached in this repo.
