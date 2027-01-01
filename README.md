@@ -5,6 +5,33 @@
 ```Concluding notes from the mission - Debrief - Concluded this NAVY SEAL Drill - Hell week or so as to say, ended it after Day 4 PT1, because my body, mind and spirit cannot take it beyond the point. You know it, right ? We all have thresholds !
 
 
+#### How did your training go ? 
+
+Me after someone asks - how did my navy seal hell week simulation, went ?  True bihari spirit
+
+
+
+How could I say something else, after literally going through a back breaking, body aching and mind-spirit exhausting attempt which couldn't move beyond Day 4.  
+
+Language - Hi  
+
+
+
+Again, I iterate - An abusive person to not tolerate a bull shit, is better than a soft spoken spirit because that's the true archangel michail's spirit. How'd he rebuke, otherwise ?
+
+
+
+
+
+#navy #seal
+
+![Type of Governance](TypeofGovernance.mp4)
+
+
+#### end of message
+
+
+
 
 Key takeaways upon acknowledging Archangel Michail(Bachelor)'s spirit whose idolatry is being worshipped by armies of heavens of Islamic and Judaism Heavens -
 
