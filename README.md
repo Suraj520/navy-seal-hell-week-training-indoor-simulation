@@ -25,7 +25,9 @@ Again, I iterate - An abusive person to not tolerate a bull shit, is better than
 
 #navy #seal
 
-![Type of Governance](TypeofGovernance.mp4) - Download and watch this video
+[![Watch the Video](https://img.shields.io/badge/Watch-Project%20Demo-red?style=for-the-badge&logo=youtube)](./TypeofGovernance.mp4)
+
+ - Download and watch this video
 
 
 #### end of message
