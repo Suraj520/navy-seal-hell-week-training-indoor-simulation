@@ -171,9 +171,7 @@ Meanwhile, if you can speculate and link it with my recent vlog that shared part
 The above scenario is probably when the deserving said - no, we are not going under concentration camp but rather build our own military and armed forces, disregarding the faith in a higher system or covenant or king's system and just lock horns, after which the heavens said - okay, as you wish. Here it comes, I will first of all destroy your weapons base, since you seem to be a perishing lot of youth prospering under fake narratives, anoints and christs through false magic and cinematography or web series/movie scripts - The book of revelation.
 
 
-[![Watch the Video](https://img.shields.io/badge/Watch-%20Video-blue?style=for-the-badge&logo=youtube)]([](https://www.youtube.com/watch?v=SW6J0pXPH2w))
-
-![Video](https://www.youtube.com/watch?v=SW6J0pXPH2w)
+[![Watch the Video](https://img.shields.io/badge/Watch-%20Video-blue?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=SW6J0pXPH2w)   
 
 #### END OF NOTICE 
 
