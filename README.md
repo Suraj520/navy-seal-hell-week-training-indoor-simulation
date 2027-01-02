@@ -4,6 +4,28 @@
 
 ```Concluding notes from the mission - Debrief - Concluded this NAVY SEAL Drill - Hell week or so as to say, ended it after Day 4 PT1, because my body, mind and spirit cannot take it beyond the point. You know it, right ? We all have thresholds !```
 
+#### My remarks on the global turmoil of events in the first week of Jan 2027
+
+The problem of the world is -
+
+
+
+Since I just tried an attempt of Navy seal hell week - 4/7 days. No one is ready to work on self first if being rebuked, they want to retaliate on others with half claims which create chaos.
+
+
+
+Imagine someone not aligned with facts and reasoning, order a chief to instantiate a strike on a base, instead of rebuking.
+
+
+
+You get me ? Have to work on first in isolation, if someone points out a flaw. It's for everyone. 
+
+
+
+Rest the commands are being fulfilled, just for the wages and livelihood purposes. What else do you expect a special forces agent, to say ? He is just following the high command
+
+#### End of Remarks
+
 
 #### How did your training go ? 
 
