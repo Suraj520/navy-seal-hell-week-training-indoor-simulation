@@ -118,7 +118,7 @@ If someone among you, share the flying heavenly elephant that can be acknowledge
 
 We have to punish whoever attempted this, launch a probe and have all the details. You have to be under the troop of Ganesha whose day is today -Wednesday and is known as Gajapathi around Shiva idolatry.
 
-[YouTube Video Broadcast](https://www.youtube.com/watch?v=2sOrCZcezFY)
+[![Watch the Video](https://img.shields.io/badge/Watch-%20Video-blue?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=2sOrCZcezFY)   
 
 [News of Ravi - Sun named guy killed](https://timesofindia.indiatimes.com/city/delhi/third-year-btech-student-found-murdered-inside-jnus-barak-hostel/articleshow/137164426.cms)
 
@@ -186,8 +186,7 @@ All relevant documents during intense physical and mental training over a sleep 
 
 Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium. ⁠ Imperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. ⁠ Amen.
 
-[Google Drive Link
-](https://drive.google.com/file/d/1-L2bVv-gw8DpGCNyM3t3KABPfaOz5yAI/view?pli=1)
+[Google Drive Link](https://drive.google.com/file/d/1-L2bVv-gw8DpGCNyM3t3KABPfaOz5yAI/view?pli=1)
 
 
 
@@ -271,7 +270,7 @@ Just maintain the format - Question - Space - Answer
 
 
 
-https://www.youtube.com/watch?v=g046hgb05Ow
+[![Watch the Video](https://img.shields.io/badge/Watch-%20Video-blue?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=g046hgb05Ow)   
 
 ##### Conclusion of Day 3's PT - Physical Training skipped with Food being cooked for a camp
 
