@@ -150,6 +150,31 @@ If archangels give satan few more month, he will create more chaos via nanotechn
 ![rebuke](rebuke.png)
 
 
+#### NOTICE - RECENT - 2nd Jan 2026 - 
+
+I'd make a vlog when I have enough energy on this -
+
+
+
+1. Why Serbia's weapon factory being destroyed under a youth led government that overthrew it's kings or its lineages's kingdom was fair ?
+
+
+
+2. Taliban - A role that they played when armed with ammos and guns, around islamic states and Emirates.
+
+
+
+Meanwhile, if you can speculate and link it with my recent vlog that shared part 1 of my analysis of (Man's search for meaning by Victor Frank L) - what happens when you're exposed to concentration camp.
+
+
+
+The above scenario is probably when the deserving said - no, we are not going under concentration camp but rather build our own military and armed forces, disregarding the faith in a higher system or covenant or king's system and just lock horns, after which the heavens said - okay, as you wish. Here it comes, I will first of all destroy your weapons base, since you seem to be a perishing lot of youth prospering under fake narratives, anoints and christs through false magic and cinematography or web series/movie scripts - The book of revelation.
+
+![Video](https://www.youtube.com/watch?v=SW6J0pXPH2w)
+
+#### END OF NOTICE 
+
+
 Psalm 118:14
 
 All relevant documents during intense physical and mental training over a sleep deprived session is attached in this repo.
